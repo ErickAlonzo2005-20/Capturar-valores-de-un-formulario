@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario - Práctica</title>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <h1>Registro de <span>Persona</span></h1>
+      <form id="miFormulario">
+
+        <!-- Nombre -->
+        <div class="field">
+          <label for="fname">Nombre</label>
+          <input type="text" id="fname" name="fname" placeholder="Ingresa tu nombre" />
+        </div>
+
+        <!-- Apellido -->
+        <div class="field">
+          <label for="lname">Apellido</label>
+          <input type="text" id="lname" name="lname" placeholder="Ingresa tu apellido" />
+        </div>
+
+        <!-- Género -->
+        <div class="field">
+          <label>Género</label>
+          <div class="radio-group">
+            <label><input type="radio" name="genero" value="masculino" /> Masculino</label>
+            <label><input type="radio" name="genero" value="femenino" /> Femenino</label>
+          </div>
+        </div>
+
+        <!-- Intereses -->
+        <div class="field">
+          <label>Intereses</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="Programar" value="Programar" /> Programar</label>
+            <label><input type="checkbox" name="intereses" value="Basket" /> Basket</label>
+            <label><input type="checkbox" name="intereses" value="musica" /> Música</label>
+            <label><input type="checkbox" name="intereses" value="tecnologia" /> Tecnología</label>
+            <label><input type="checkbox" name="intereses" value="Comer" /> Comer</label>
+            <label><input type="checkbox" name="intereses" value="Ver anime" /> Ver anime</label>
+
+          </div>
+        </div>
+
+        <!-- País -->
+        <div class="field">
+          <label for="pais">País</label>
+          <select id="pais" name="pais">
+            <option value="">Selecciona</option>
+            <option value="Republica Dominicana" >Republica Dominicana</option>
+            <option value="argentina">Argentina</option>
+             <option value="Inglaterra">Inglaterra</option>
+            <option value="colombia">Colombia</option>
+            <option value="mexico">México</option>
+            <option value="españa">España</option>
+            <option value="Estados Unidos">Estados Unidos</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+
+        <!-- Comentario -->
+        <div class="field">
+          <label for="comentario">Comentario</label>
+          <textarea id="comentario" name="comentario" placeholder="Escribe algo..."></textarea>
+        </div>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
